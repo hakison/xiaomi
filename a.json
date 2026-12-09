@@ -396,7 +396,14 @@
           "linkDownload": " https://github.com/hakison/xiaomi/releases/download/khoapp1/settingandroi.apk",
           "preview": ["https://github.com/movielegend/KhoApp/releases/download/khoapp1/logo1.jpg"]
         },
-        
+        {
+          "name": "Chuyển ảnh lên tivi",
+          "versionName": "Chuyển ảnh lên tivi chú ý ảnh 16:9 ngang mới đặt dc hình nền",
+          "type": "Giải Trí",
+          "logo": " ",
+          "linkDownload": "https://github.com/hakison/xiaomi/releases/download/khoapp1/drop.apk",
+          "preview": [" "]
+        },
         {
           "name": "EZVIZ CAMERA",
           "versionName": "mới nhất",
@@ -415,16 +422,7 @@
           "preview": [" "]
         },
 
-        
-
-        {
-          "name": "Fix_CậpNhậtThờiGian",
-          "versionName": "Mới Nhất",
-          "type": "Tiện ích",
-          "logo": "https://raw.githubusercontent.com/movielegend/KhoApp/main/Apps/Fix_CậpNhậtThờiGian/logo.png",
-          "linkDownload": "https://github.com/movielegend/KhoApp/releases/download/KhoApp/com-cgutman-androidremotedebugger-16-62721314-9ebfb5f7a50f1713f1a835afa49995d2.apk",
-          "preview": ["https://raw.githubusercontent.com/movielegend/KhoApp/main/Apps/Fix_CậpNhậtThờiGian/anh.png"]
-        },
+      
         {
           "name": "Giọng Nói KiKi",
           "versionName": "24.1.1",
