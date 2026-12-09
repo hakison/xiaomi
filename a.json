@@ -221,6 +221,14 @@
           "preview": ["https://raw.githubusercontent.com/movielegend/KhoApp/main/Apps/Youtube1/anh1.png"]
         },
         {
+          "name": "KARAOKE ",
+          "versionName": "mới nhất",
+          "type": "Giải Trí",
+          "logo": " ",
+          "linkDownload": "https://github.com/hakison/xiaomi/releases/download/khoapp1/karaoke.apk",
+          "preview": [" "]
+        },
+        {
           "name": "XIMAO FILM",
           "versionName": "DESIG VIET",
           "type": "Giải Trí",
@@ -399,12 +407,12 @@
         },
          
         {
-          "name": "Dọn Rác Tivi quốc tế",
-          "versionName": "mới nhất",
-          "type": "Tiện ích",
-          "logo": "",
-          "linkDownload": "https://github.com/hakison/xiaomi/releases/download/khoapp1/cleanRAM.apk",
-          "preview": [""]
+          "name": "Zoom Meeting",
+          "versionName": "phần mềm họp và học trực tuyến",
+          "type": "Giải Trí",
+          "logo": " ",
+          "linkDownload": "https://github.com/hakison/xiaomi/releases/download/khoapp1/zommetting.apk",
+          "preview": [" "]
         },
 
         
