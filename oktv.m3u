@@ -96,6 +96,36 @@ https://live.mediatech.vn/live/28595222e707a364251b8724717894baa46/playlist.m3u8
 https://live-hq.evgcdn.net/live/2858e0e3ef3174443ae90f26ba4a8f0643f/chunklist.m3u8
 
 
+#EXTINF:-1 group-title="HTV;TIN TỨC" tvg-logo="https://img.vtvprime.vn/26HXxUhGqFKo17G_-hDdZMqV-ccEhsMI7eMqDVj01xo/rs:fit:836:468/czM6Ly9wcmQtc24taW1hZ2VzL2NoYW5uZWwvMTYyNTE3MWYtYjM5OC00NGVhLWE4ZDktYWM5NzMzMzQ0MGJiLnBuZw==.png" drm-key="7b4db62fb5424a6eb2908842a8292775:e37c493320374e4aa42679bffb85c742",HTV1
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7b4db62fb5424a6eb2908842a8292775:e37c493320374e4aa42679bffb85c742
+https://liveatmvng.vtvprime.vn/live/data8/HTV1/Live_DASHDRM/HTV1.mpd
+#EXTINF:-1 group-title="HTV" tvg-logo="https://img.vtvprime.vn/fJOBUrr8Yjc2GdkFT8qCHqGblsrfRYe1U_9K8wZhFLo/rs:fit:836:468/czM6Ly9wcmQtc24taW1hZ2VzL2NoYW5uZWwvNDQ4ZWFhMmUtNjY4Ny00MTNmLWExZjAtZTNmZGQwMDNmMzIxLnBuZw==.png" drm-key="7b4db62fb5424a6eb2908842a8292775:e37c493320374e4aa42679bffb85c742",HTV2
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7b4db62fb5424a6eb2908842a8292775:e37c493320374e4aa42679bffb85c742
+https://liveatmvng.vtvprime.vn/live/data8/HTV2/Live_DASHDRM/HTV2.mpd
+#EXTINF:-1 group-title="HTV;THIẾU NHI" tvg-logo="https://img.vtvprime.vn/ooJ8JlFz-zeMcBxx9BfAmDQ4W_qS1ZqETEhN7X5jENg/rs:fit:836:468/czM6Ly9wcmQtc24taW1hZ2VzL2NoYW5uZWwvOWZiN2FhM2UtMjZhZS00MjM4LTliODctYmVlODQ0NTE2NjAzLnBuZw==.png" drm-key="7b4db62fb5424a6eb2908842a8292775:e37c493320374e4aa42679bffb85c742",HTV3
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7b4db62fb5424a6eb2908842a8292775:e37c493320374e4aa42679bffb85c742
+https://liveatmvng.vtvprime.vn/live/data8/HTV3/Live_DASHDRM/HTV3.mpd
+#EXTINF:-1 group-title="HTV" tvg-logo="https://img.vtvprime.vn/R0KBFFlJAt_FGBI4wwZRX5C4ehsANCViX6deak72MpM/rs:fit:836:468/czM6Ly9wcmQtc24taW1hZ2VzL2NoYW5uZWwvMDZkZjY4ZjItNDZlMS00NWYwLThhYzQtMzRlZjRmY2M4OGQ2LnBuZw==.png" drm-key="7b4db62fb5424a6eb2908842a8292775:e37c493320374e4aa42679bffb85c742",HTV4
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7b4db62fb5424a6eb2908842a8292775:e37c493320374e4aa42679bffb85c742
+https://liveatmvng.vtvprime.vn/live/data8/HTVKey/Live_DASHDRM/HTVKey.mpd
+#EXTINF:-1 group-title="HTV" tvg-logo="https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/refs/heads/main/HTV5.jpg",HTV5
+https://freem3u.xyz/api/live/play.m3u8?vid=151
+#EXTINF:-1 group-title="HTV;PHIM TRUYỆN" tvg-logo="https://img.vtvprime.vn/zDaiE9NLaXGlis-i1_-BcnvL2Hsom_u8cOBK9A_qNSs/rs:fit:836:468/czM6Ly9wcmQtc24taW1hZ2VzL2NoYW5uZWwvNzI3MzAxYjAtNWY5MS00Y2RmLWJkMDAtMmU0YTdiYTc4ODRiLnBuZw==.png" drm-key="7b4db62fb5424a6eb2908842a8292775:e37c493320374e4aa42679bffb85c742",HTV7
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7b4db62fb5424a6eb2908842a8292775:e37c493320374e4aa42679bffb85c742
+https://liveatmvng.vtvprime.vn/live/data8/HTV7HD/Live_DASHDRM/HTV7HD.mpd
+#EXTINF:-1 group-title="HTV;PHIM TRUYỆN" tvg-logo="https://img.vtvprime.vn/jCtYQZf-YkKo7QKpR7B5hlnNKJ_CuHC7eTCBjqzgBsk/rs:fit:836:468/czM6Ly9wcmQtc24taW1hZ2VzL2NoYW5uZWwvMWQ3NmQ0NjktZWUzYS00ODQ4LWFkZjctMTk3MmNkMjI0OTQ5LnBuZw==.png" drm-key="7b4db62fb5424a6eb2908842a8292775:e37c493320374e4aa42679bffb85c742",HTV9
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7b4db62fb5424a6eb2908842a8292775:e37c493320374e4aa42679bffb85c742
+https://liveatmvng.vtvprime.vn/live/data8/HTV9/Live_DASHDRM/HTV9.mpd
+#EXTINF:-1 group-title="HTV;THỂ THAO" tvg-logo="https://img.vtvprime.vn/_WODz0GsX7BWCCkjqw1SZBU8LlG0jdMoeq3WmD821Bo/rs:fit:836:468/czM6Ly9wcmQtc24taW1hZ2VzL2NoYW5uZWwvYmM2OWVkNDctYTBmZC00YTY5LTlhYmQtMDVjNDY3OWZhMDEyLnBuZw==.png" drm-key="7b4db62fb5424a6eb2908842a8292775:e37c493320374e4aa42679bffb85c742",HTV Thể Thao
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7b4db62fb5424a6eb2908842a8292775:e37c493320374e4aa42679bffb85c742
+https://liveatmvng.vtvprime.vn/live/data8/HTV_THETHAO/Live_DASHDRM/HTV_THETHAO.mpd
 
 
 
