@@ -1,0 +1,61 @@
+name: Auto Update anhnen.rss
+
+on:
+  push:
+    paths:
+      - 'DCIM/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-rss:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate anhnen.rss with auto version
+        run: |
+          python3 - << 'EOF'
+          import os, re, urllib.parse
+
+          user = "hakison"
+          repo = "xiaomi"
+          branch = "main"
+          folder = "DCIM"
+          ver = os.environ.get("GITHUB_SHA", "1")[:7]
+          domain = "raw." + "githubusercontent.com"
+          base_url = f"https://{domain}/{user}/{repo}/{branch}/{folder}/"
+
+          def natural_key(s):
+              return [int(t) if t.isdigit() else t.lower() for t in re.split(r'(\d+)', s)]
+
+          exts = (".jpg", ".jpeg", ".png", ".webp")
+          files = sorted([f for f in os.listdir(folder) if f.lower().endswith(exts)], key=natural_key)
+
+          lines = [
+              '<?xml version="1.0" encoding="UTF-8"?>',
+              '<feed>'
+          ]
+
+          for i, name in enumerate(files, 1):
+              full_url = f"{base_url}{urllib.parse.quote(name)}?v={ver}"
+              lines.append('  <entry>')
+              lines.append(f'    <title>Hinh {i}</title>')
+              lines.append(f'    <content><![CDATA[<a href="{full_url}">[link]</a> /u/Minh ]]></content>')
+              lines.append('  </entry>')
+
+          lines.append('</feed>')
+
+          with open("anhnen.rss", "w", encoding="utf-8") as f:
+              f.write("\n".join(lines))
+          EOF
+
+      - name: Commit and push anhnen.rss
+        run: |
+          git config --local user.email "github-actions[bot]@https://github.com"
+          git config --local user.name "github-actions[bot]"
+          git add anhnen.rss
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto update anhnen.rss" && git push)
