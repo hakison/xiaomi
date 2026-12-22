@@ -352,6 +352,15 @@
           "preview": ["https://raw.githubusercontent.com/movielegend/KhoApp/main/Apps/Truyền Màn Hình/anh.png"]
         },
         {
+          "name": "Thông Tin tvi",
+          "versionName": "mới nhất",
+          "type": "Tiện ích",
+          "logo": "https://raw.githubusercontent.com/hakison/xiaomi/main/Apps/SETTING/logo.png",
+          "linkDownload": "https://github.com/hakison/xiaomi/releases/download/khoapp1/miinfo.apk",
+          "preview": ["https://github.com/movielegend/KhoApp/releases/download/khoapp1/logo1.jpg"]
+        },
+
+        {
           "name": "AirScreen",
           "versionName": "2.14.1",
           "type": "Tiện ích",
@@ -359,14 +368,7 @@
           "linkDownload": "https://github.com/movielegend/KhoApp/releases/download/KhoApp/AirScreen.v2.14.1.Mod.apk",
           "preview": ["https://raw.githubusercontent.com/movielegend/KhoApp/main/Apps/AirScreen/anh.png"]
         },
-        { 
-          "name": "Google",
-          "versionName": "mới nhất",
-          "type": "Tiện ích",
-          "logo": "https://raw.githubusercontent.com/hakison/xiaomi/main/Apps/google/google-logo.jpg ",
-          "linkDownload": "https://github.com/hakison/xiaomi/releases/download/khoapp1/google.apk",
-          "preview": ["https://raw.githubusercontent.com/hakison/xiaomi/main/Apps/google/google-logo.jpg"]
-        },
+        
         {
           "name": "DOWNLOADER",
           "versionName": "1.5.0",
@@ -382,6 +384,14 @@
           "logo": "https://raw.githubusercontent.com/hakison/xiaomi/main/Apps/AN/t%E1%BA%A3i-xu%E1%BB%91ng-_1_.png",
           "linkDownload": "https://github.com/hakison/xiaomi/releases/download/khoapp1/an.apk",
           "preview": ["https://raw.githubusercontent.com/hakison/xiaomi/main/Apps/AN/t%E1%BA%A3i-xu%E1%BB%91ng-_1_.png"]
+        },
+        { 
+          "name": "Google",
+          "versionName": "mới nhất",
+          "type": "Tiện ích",
+          "logo": "https://raw.githubusercontent.com/hakison/xiaomi/main/Apps/google/google-logo.jpg ",
+          "linkDownload": "https://github.com/hakison/xiaomi/releases/download/khoapp1/google.apk",
+          "preview": ["https://raw.githubusercontent.com/hakison/xiaomi/main/Apps/google/google-logo.jpg"]
         },
         {
           "name": "THND",
@@ -497,15 +507,7 @@
           "preview": ["https://github.com/movielegend/KhoApp/releases/download/khoapp1/logo1.jpg"]
         },
         
-        {
-          "name": "Thông Tin tvi",
-          "versionName": "mới nhất",
-          "type": "Tiện ích",
-          "logo": "https://raw.githubusercontent.com/hakison/xiaomi/main/Apps/SETTING/logo.png",
-          "linkDownload": "https://github.com/hakison/xiaomi/releases/download/khoapp1/miinfo.apk",
-          "preview": ["https://github.com/movielegend/KhoApp/releases/download/khoapp1/logo1.jpg"]
-        },
-
+        
         {
           "name": "Cập nhật Ứng dụng",
           "versionName": "mới nhất",
