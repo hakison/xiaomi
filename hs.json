@@ -210,6 +210,7 @@
           "type": "Giải Trí",
           "logo": "https://raw.githubusercontent.com/movielegend/KhoApp/main/Apps/TizenYoutube/logo.png",
           "linkDownload": "https://github.com/hakison/xiaomi/releases/download/khoapp1/tizen_1.apk",
+          "note": "dành cho tivi cấu hinh ram thấp .",
           "preview": ["https://raw.githubusercontent.com/movielegend/KhoApp/main/Apps/TizenYoutube/anh.png"]
         },
         {
@@ -351,6 +352,15 @@
           "preview": ["https://raw.githubusercontent.com/movielegend/KhoApp/main/Apps/Truyền Màn Hình/anh.png"]
         },
         {
+          "name": "Thông Tin tvi",
+          "versionName": "mới nhất",
+          "type": "Tiện ích",
+          "logo": "https://raw.githubusercontent.com/hakison/xiaomi/main/Apps/SETTING/logo.png",
+          "linkDownload": "https://github.com/hakison/xiaomi/releases/download/khoapp1/miinfo.apk",
+          "preview": ["https://github.com/movielegend/KhoApp/releases/download/khoapp1/logo1.jpg"]
+        },
+
+        {
           "name": "AirScreen",
           "versionName": "2.14.1",
           "type": "Tiện ích",
@@ -358,14 +368,7 @@
           "linkDownload": "https://github.com/movielegend/KhoApp/releases/download/KhoApp/AirScreen.v2.14.1.Mod.apk",
           "preview": ["https://raw.githubusercontent.com/movielegend/KhoApp/main/Apps/AirScreen/anh.png"]
         },
-        {
-          "name": "Miracast",
-          "versionName": "1.3.2",
-          "type": "Tiện ích",
-          "logo": "https://raw.githubusercontent.com/movielegend/KhoApp/main/Apps/Miracast/logo1.png",
-          "linkDownload": "https://raw.githubusercontent.com/movielegend/KhoApp/main/Apps/Miracast/Miracast 1.3.2.apk",
-          "preview": ["https://raw.githubusercontent.com/movielegend/KhoApp/main/Apps/Miracast/anh1.png"]
-        },
+        
         {
           "name": "DOWNLOADER",
           "versionName": "1.5.0",
@@ -381,6 +384,25 @@
           "logo": "https://raw.githubusercontent.com/hakison/xiaomi/main/Apps/AN/t%E1%BA%A3i-xu%E1%BB%91ng-_1_.png",
           "linkDownload": "https://github.com/hakison/xiaomi/releases/download/khoapp1/an.apk",
           "preview": ["https://raw.githubusercontent.com/hakison/xiaomi/main/Apps/AN/t%E1%BA%A3i-xu%E1%BB%91ng-_1_.png"]
+        },
+        { 
+          "name": "Google",
+          "versionName": "mới nhất",
+          "type": "Tiện ích",
+          "logo": "https://raw.githubusercontent.com/hakison/xiaomi/main/Apps/google/google-logo.jpg ",
+          "linkDownload": "https://github.com/hakison/xiaomi/releases/download/khoapp1/google.apk",
+          "preview": ["https://raw.githubusercontent.com/hakison/xiaomi/main/Apps/google/google-logo.jpg"]
+        },
+        {
+          "name": "THND",
+          "versionName": "mới nhất",
+          "type": "Truyền hình trực tuyến",
+          "logo": "https://raw.githubusercontent.com/hakison/xiaomi/main/Apps/tivi/tivi.png",
+          "linkDownload": "https://github.com/hakison/xiaomi/releases/download/khoapp1/sontvndnew.apk",
+          "note": "Ứng dụng xem truyền hình miễn phí.",
+          "preview": [
+            "https://raw.githubusercontent.com/hakison/xiaomi/main/Apps/tivi/tivi.png"
+          ]
         }
         
       ]
@@ -394,6 +416,7 @@
           "type": "Tiện ích",
           "logo": "https://raw.githubusercontent.com/hakison/xiaomi/main/Apps/tvos2.2/a.png",
           "linkDownload": "https://github.com/hakison/xiaomi/releases/download/khoapp1/TVOS2.2.apk",
+          "note": "giao diện ios dành cho quốc tế mới nhất .",
           "preview": [""]
         },
         {
@@ -402,6 +425,7 @@
           "type": "Tiện ích",
           "logo": "https://raw.githubusercontent.com/hakison/xiaomi/main/Apps/SETTING/logo.png",
           "linkDownload": " https://github.com/hakison/xiaomi/releases/download/khoapp1/settingandroi.apk",
+          "note": "bật adb trước khi cài mở cho andori tivi xioami 11 .",
           "preview": ["https://github.com/movielegend/KhoApp/releases/download/khoapp1/logo1.jpg"]
         },
         {
@@ -410,6 +434,7 @@
           "type": "Giải Trí",
           "logo": " ",
           "linkDownload": "https://github.com/hakison/xiaomi/releases/download/khoapp1/drop.apk",
+          "note": " nhập ip trên tivi bật adb connec tới tivi rồi chọn ảnh tải lên tivi.",
           "preview": [" "]
         },
         {
@@ -447,7 +472,14 @@
           "linkDownload": "https://github.com/hakison/xiaomi/releases/download/khoapp1/browser.2.apk",
           "preview": ["https://github.com/movielegend/KhoApp/releases/download/khoapp1/logo_coccoc.jpg"]
         },
-        
+        {
+          "name": "Duyệt WEB VXM",
+          "versionName": "mới nhất",
+          "type": "Tiện ích",
+          "logo": "https://github.com/movielegend/KhoApp/releases/download/khoapp1/logo_coccoc.jpg",
+          "linkDownload": "https://github.com/hakison/xiaomi/releases/download/khoapp1/VXMBrowser.apk",
+          "preview": ["https://github.com/movielegend/KhoApp/releases/download/khoapp1/logo_coccoc.jpg"]
+        },
         { 
           "name": "Google",
           "versionName": "mới nhất",
@@ -475,15 +507,7 @@
           "preview": ["https://github.com/movielegend/KhoApp/releases/download/khoapp1/logo1.jpg"]
         },
         
-        {
-          "name": "Thông Tin tvi",
-          "versionName": "mới nhất",
-          "type": "Tiện ích",
-          "logo": "https://raw.githubusercontent.com/hakison/xiaomi/main/Apps/SETTING/logo.png",
-          "linkDownload": "https://github.com/hakison/xiaomi/releases/download/khoapp1/miinfo.apk",
-          "preview": ["https://github.com/movielegend/KhoApp/releases/download/khoapp1/logo1.jpg"]
-        },
-
+        
         {
           "name": "Cập nhật Ứng dụng",
           "versionName": "mới nhất",
