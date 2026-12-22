@@ -210,6 +210,7 @@
           "type": "Giải Trí",
           "logo": "https://raw.githubusercontent.com/movielegend/KhoApp/main/Apps/TizenYoutube/logo.png",
           "linkDownload": "https://github.com/hakison/xiaomi/releases/download/khoapp1/tizen_1.apk",
+          "note": "dành cho tivi cấu hinh ram thấp .",
           "preview": ["https://raw.githubusercontent.com/movielegend/KhoApp/main/Apps/TizenYoutube/anh.png"]
         },
         {
@@ -405,6 +406,7 @@
           "type": "Tiện ích",
           "logo": "https://raw.githubusercontent.com/hakison/xiaomi/main/Apps/tvos2.2/a.png",
           "linkDownload": "https://github.com/hakison/xiaomi/releases/download/khoapp1/TVOS2.2.apk",
+          "note": "giao diện ios dành cho quốc tế mới nhất .",
           "preview": [""]
         },
         {
@@ -413,6 +415,7 @@
           "type": "Tiện ích",
           "logo": "https://raw.githubusercontent.com/hakison/xiaomi/main/Apps/SETTING/logo.png",
           "linkDownload": " https://github.com/hakison/xiaomi/releases/download/khoapp1/settingandroi.apk",
+          "note": "bật adb trước khi cài mở cho andori tivi xioami 11 .",
           "preview": ["https://github.com/movielegend/KhoApp/releases/download/khoapp1/logo1.jpg"]
         },
         {
@@ -421,6 +424,7 @@
           "type": "Giải Trí",
           "logo": " ",
           "linkDownload": "https://github.com/hakison/xiaomi/releases/download/khoapp1/drop.apk",
+          "note": " nhập ip trên tivi bật adb connec tới tivi rồi chọn ảnh tải lên tivi.",
           "preview": [" "]
         },
         {
@@ -458,7 +462,14 @@
           "linkDownload": "https://github.com/hakison/xiaomi/releases/download/khoapp1/browser.2.apk",
           "preview": ["https://github.com/movielegend/KhoApp/releases/download/khoapp1/logo_coccoc.jpg"]
         },
-        
+        {
+          "name": "Duyệt WEB VXM",
+          "versionName": "mới nhất",
+          "type": "Tiện ích",
+          "logo": "https://github.com/movielegend/KhoApp/releases/download/khoapp1/logo_coccoc.jpg",
+          "linkDownload": "https://github.com/hakison/xiaomi/releases/download/khoapp1/VXMBrowser.apk",
+          "preview": ["https://github.com/movielegend/KhoApp/releases/download/khoapp1/logo_coccoc.jpg"]
+        },
         { 
           "name": "Google",
           "versionName": "mới nhất",
