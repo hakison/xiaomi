@@ -389,9 +389,9 @@
           "name": "Google",
           "versionName": "mới nhất",
           "type": "Tiện ích",
-          "logo": "https://raw.githubusercontent.com/hakison/xiaomi/main/Apps/google/google-logo.jpg ",
+          "logo": " ",
           "linkDownload": "https://github.com/hakison/xiaomi/releases/download/khoapp1/google.apk",
-          "preview": ["https://raw.githubusercontent.com/hakison/xiaomi/main/Apps/google/google-logo.jpg"]
+          "preview": [" "]
         },
         {
           "name": "THND",
@@ -472,14 +472,7 @@
           "linkDownload": "https://github.com/hakison/xiaomi/releases/download/khoapp1/browser.2.apk",
           "preview": ["https://github.com/movielegend/KhoApp/releases/download/khoapp1/logo_coccoc.jpg"]
         },
-        {
-          "name": "Duyệt WEB VXM",
-          "versionName": "mới nhất",
-          "type": "Tiện ích",
-          "logo": "https://github.com/movielegend/KhoApp/releases/download/khoapp1/logo_coccoc.jpg",
-          "linkDownload": "https://github.com/hakison/xiaomi/releases/download/khoapp1/VXMBrowser.apk",
-          "preview": ["https://github.com/movielegend/KhoApp/releases/download/khoapp1/logo_coccoc.jpg"]
-        },
+        
         { 
           "name": "Google",
           "versionName": "mới nhất",
